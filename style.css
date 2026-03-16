@@ -1,0 +1,125 @@
+/* ===== GENERAL ===== */
+body {
+    margin: 0;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    background: #fdf6f0;
+    color: #333;
+}
+
+.container { max-width: 1200px; margin: 0 auto; padding: 0 1rem; }
+
+/* ===== HEADER ===== */
+header {
+    background: #ff6f3c;
+    color: #fff;
+    padding: 1rem 0;
+}
+header h1 { margin: 0; font-size: 1.8rem; }
+header p { margin: 0; font-size: 0.9rem; font-weight: 400; }
+.logo-section { display: flex; align-items: center; gap: 0.8rem; }
+
+/* ===== NAVIGATION ===== */
+nav { background: #fff; box-shadow: 0 2px 6px rgba(0,0,0,0.1); }
+.nav-menu { display: flex; gap: 1rem; list-style: none; padding: 0.5rem 0; margin: 0; }
+.nav-btn { background: none; border: none; cursor: pointer; padding: 0.5rem 1rem; font-weight: 600; transition: 0.2s; }
+.nav-btn.active, .nav-btn:hover { background: #ff6f3c; color: #fff; border-radius: 8px; }
+
+/* ===== MAIN VIEWS ===== */
+.view { display: none; padding: 2rem 0; }
+.view.active { display: block; }
+
+.home-hero { text-align: center; }
+.features-grid { display: flex; justify-content: center; gap: 1rem; margin: 2rem 0; }
+.feature-card { background: #fff; padding: 1rem; border-radius: 12px; box-shadow: 0 4px 10px rgba(0,0,0,0.05); flex: 1; max-width: 200px; transition: transform 0.2s; }
+.feature-card:hover { transform: translateY(-5px); }
+
+/* ===== BUTTONS ===== */
+button { cursor: pointer; font-family: inherit; }
+.btn-primary { background: #ff6f3c; color: #fff; border: none; padding: 0.7rem 1.2rem; border-radius: 8px; font-weight: 600; transition: 0.2s; }
+.btn-primary:hover { background: #ff8b5c; }
+.btn-secondary { background: #eee; color: #333; border: none; padding: 0.7rem 1.2rem; border-radius: 8px; transition: 0.2s; }
+.btn-secondary:hover { background: #ddd; }
+
+/* ===== RECIPE GRID ===== */
+.recipe-grid { display: grid; grid-template-columns: repeat(auto-fill,minmax(280px,1fr)); gap: 1.5rem; margin-top: 1rem; }
+
+/* ===== RECIPE CARD ===== */
+.recipe-card {
+    background: #fff;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.05);
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.2s;
+}
+.recipe-card:hover { transform: translateY(-5px); }
+
+.recipe-image { position: relative; }
+.recipe-image img { width: 100%; height: 180px; object-fit: cover; display: block; }
+.category-badge {
+    position: absolute; top: 10px; left: 10px;
+    background: #ff6f3c; color: #fff;
+    padding: 0.3rem 0.7rem; border-radius: 12px;
+    font-size: 0.75rem; font-weight: 600; text-transform: uppercase;
+}
+
+.recipe-content { padding: 1rem; flex: 1; display: flex; flex-direction: column; gap: 0.5rem; }
+.recipe-content h3 { margin: 0; font-size: 1.2rem; }
+
+/* Ingredients Tags */
+.ingredients-tags { display: flex; flex-wrap: wrap; gap: 0.3rem; }
+.ingredient-tag { background: #ffe5d3; color: #ff6f3c; padding: 0.2rem 0.5rem; border-radius: 6px; font-size: 0.75rem; }
+
+/* Instructions Collapsible */
+.toggle-instructions { background: #f8f8f8; border: 1px solid #ccc; padding: 0.4rem 0.8rem; border-radius: 8px; font-size: 0.85rem; margin-top: 0.5rem; transition: 0.2s; }
+.toggle-instructions:hover { background: #eee; }
+.instructions-content { max-height: 0; overflow: hidden; transition: max-height 0.3s ease; }
+.instructions-content.expanded { max-height: 500px; margin-top: 0.5rem; }
+
+/* Favorite / Remove Buttons */
+.btn-favorite, .btn-remove { margin-top: auto; padding: 0.5rem; font-weight: 600; border-radius: 8px; border: none; transition: transform 0.2s; }
+.btn-favorite { background: #ff6f3c; color: #fff; }
+.btn-favorite:hover { transform: scale(1.05); }
+.btn-remove { background: #ccc; color: #333; }
+.btn-remove:hover { transform: scale(1.05); }
+
+/* No Results / Favorites */
+.no-results { text-align: center; padding: 2rem; background: #fff0f0; border-radius: 12px; box-shadow: 0 4px 12px rgba(0,0,0,0.05); }
+.no-results-icon { font-size: 3rem; margin-bottom: 1rem; }
+
+/* ==================== FOOTER ==================== */
+footer {
+    background: linear-gradient(135deg, #FF6F61, #FFB347); /* colorful gradient */
+    color: #fff;
+    padding: 30px 0;
+    font-family: Arial, Helvetica, sans-serif; /* keep built-in font */
+}
+
+footer h3 {
+    color: #fff;
+    margin-bottom: 10px;
+}
+
+footer ul li {
+    color: #fff;
+    margin-bottom: 5px;
+}
+
+.footer-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: space-between;
+}
+
+.footer-section {
+    flex: 1 1 250px;
+}
+
+.footer-bottom {
+    text-align: center;
+    border-top: 1px solid rgba(255,255,255,0.3);
+    padding-top: 10px;
+    margin-top: 20px;
+}
